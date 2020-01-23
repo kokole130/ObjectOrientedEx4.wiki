@@ -2,8 +2,13 @@ Welcome to the ObjectOrientedEx4 wiki!
 
 ## Introdction:
 
-In this project we studied the world of GUI closely, looked for lots of resources from the internet and the material we learned in the classroom to bring a convenient and simple display window.
-This assignment provided us with a great deal of understanding about threads, optimizing our algorithms, and significantly improving run times.
+In this project we studied the world of GUI closely, looked for lots of resources from the internet and the material we
+
+learned in the classroom to bring a convenient and simple display window.
+
+This assignment provided us with a great deal of understanding about threads, optimizing our algorithms, and significantly
+
+improving run times.
 
 ## About Our Project:
 
