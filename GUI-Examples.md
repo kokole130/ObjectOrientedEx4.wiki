@@ -17,7 +17,7 @@ map 10:
 map 7:
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/3mo1eyztgcmq.png" border="0" alt="7" /></a>
 
-Automatic game additional tools:
+**Automatic game additional tools:**
 
 Game played:
 
@@ -32,7 +32,7 @@ Best score:
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/owixlrtzgzzk.png" border="0" alt="best score" /></a>
 
 
-**Saving to KML:
+**Saving to KML**:
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/nj0mzgdnzla0.jpeg" border="0" alt="kml." /></a>
 
 
