@@ -3,6 +3,7 @@ Hello user !
 here we will show you a GUI Example of our game.
 
 Start window choosing mode:
+
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/znbznyloligm.png" border="0" alt="starting window" /></a>
 
 choosing map:
