@@ -4,9 +4,25 @@ Our project represent a game, an upgraded pac-man, the had robots as a character
 The goal of the game is to collect as many fruit as you can in the limited time.
 
 In the game There are two modes:
-* Auto Game - use the GraphAlgo and his algorithms to play the optinal game. 
-* Manual Game - the user is moving the robots by mouth, inorder to collect the fruits.
+## Manual Game   
+the user is moving the robots by mouth, inorder to collect the fruits.
+In the manual game the user plays fully and tries to get the best result.
+
+## Auto Game  
+use the GraphAlgo and his algorithms to play the optinal game. 
 
 The game GUI was implemented by JFrame, inorder to get visual graph and characters.
+
+In addition, in the automatic game - the server provided a database to which all results of all players are saved.
+
+There are several steps in the game that each player must go through to advance to the next level, this is part of the 
+
+server requirements.
+
+The automatic game can analyze the player's details (how many games played, his best score at each stage, his current 
+
+level and his position at each stage relative to the rest of the class) at any given moment, thus allowing the user a good
+
+ gaming experience.
 
 **We hope you will enjoy!**
