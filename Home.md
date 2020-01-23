@@ -25,4 +25,15 @@ level and his position at each stage relative to the rest of the class) at any g
 
  gaming experience.
 
+* DialogSQL:
+We added the DialogSQL class to the automatic game to streamline the entire data extraction process from the data base.
+
+It is important to note that in the DialogSQL class, the commands that helped us compute faster are commands in SQL
+
+language.
+
+In this class we performed the player details calculations - current stage, amount of games, best result and also in 
+
+relation to the other contestants.
+
 **We hope you will enjoy!**
