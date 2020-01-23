@@ -32,7 +32,7 @@ Best score:
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/owixlrtzgzzk.png" border="0" alt="best score" /></a>
 
 
-Saving to KML:
+**Saving to KML:
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/nj0mzgdnzla0.jpeg" border="0" alt="kml." /></a>
 
 
