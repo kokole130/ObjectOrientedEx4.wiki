@@ -25,7 +25,7 @@ level and his position at each stage relative to the rest of the class) at any g
 
  gaming experience.
 
-# DialogSQL:
+**DialogSQL:**
 
 We added the DialogSQL class to the automatic game to streamline the entire data extraction process from the data base.
 
