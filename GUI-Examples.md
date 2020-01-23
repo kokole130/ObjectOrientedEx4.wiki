@@ -20,12 +20,15 @@ map 7:
 Automatic game additional tools:
 
 Game played:
+
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/nwg5qzyoytxy.png" border="0" alt="game played" /></a>
 
 Current level:
+
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/n0mizuw2ntkn.png" border="0" alt="current level" /></a>
 
 Best score:
+
 <a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up2/owixlrtzgzzk.png" border="0" alt="best score" /></a>
 
 
